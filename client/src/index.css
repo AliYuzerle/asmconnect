@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  background: #18191A;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Montserrat:wght@400;700&display=swap');
+
+/* Ana başlıklar ve sekmeler için Orbitron + neon efekt */
+.orbitron-header {
+  font-family: 'Orbitron', Arial, sans-serif;
+  color: #FFD600;
+  text-shadow:
+    0 0 4px #FFD600,
+    0 0 8px #FFD600,
+    0 0 16px #FFD60044;
+  letter-spacing: 1.5px;
+  font-weight: 900;
+}
+
+/* Neon başlıklar için eski class, Orbitron öncelikli */
+.neon-text {
+  font-family: 'Orbitron', 'Montserrat', Arial, sans-serif;
+  color: #FFD600;
+  text-shadow:
+    0 0 4px #FFD600,
+    0 0 8px #FFD600,
+    0 0 16px #FFD60044;
+  letter-spacing: 1.5px;
+  font-weight: 900;
+}
+
+.montserrat-text {
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: #bfc0c0;
+  font-weight: 700;
+}
